@@ -1,0 +1,5 @@
+PageFactoryLogin\HomePageFactory.class
+PageFactoryLogin\LoginPageFactory.class
+PageObjects\LoginPage.class
+StepDefinitions\PageFactoryLoginStep.class
+TestRunner\RunTest.class
